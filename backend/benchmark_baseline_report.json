@@ -1,0 +1,550 @@
+{
+  "timestamp": "2026-11-01T14:37:36Z",
+  "total_queries": 25,
+  "metrics": {
+    "mrr": 0.81,
+    "hit_at_3": 0.96,
+    "hit_at_5": 0.96,
+    "hit_at_10": 0.96,
+    "avg_latency_ms": 7482.0
+  },
+  "category_breakdown": {
+    "Administration": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Programs & Fees": {
+      "total": 3,
+      "mrr_sum": 3.0,
+      "hit_at_5": 3
+    },
+    "Special Academies": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "International Skilling": {
+      "total": 2,
+      "mrr_sum": 2.0,
+      "hit_at_5": 2
+    },
+    "Language Certifications": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Undergraduate Programs": {
+      "total": 1,
+      "mrr_sum": 0.08333333333333333,
+      "hit_at_5": 0
+    },
+    "Data & Analytics": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Business & Management": {
+      "total": 1,
+      "mrr_sum": 0.3333333333333333,
+      "hit_at_5": 1
+    },
+    "Engineering & Technology": {
+      "total": 2,
+      "mrr_sum": 0.8333333333333333,
+      "hit_at_5": 2
+    },
+    "Governance": {
+      "total": 1,
+      "mrr_sum": 0.5,
+      "hit_at_5": 1
+    },
+    "Industry Partnerships": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Events & Milestones": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Campus & Centers": {
+      "total": 1,
+      "mrr_sum": 0.5,
+      "hit_at_5": 1
+    },
+    "Recruitment & Careers": {
+      "total": 1,
+      "mrr_sum": 0.5,
+      "hit_at_5": 1
+    },
+    "Workshops & Training": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Postgraduate & Diploma": {
+      "total": 1,
+      "mrr_sum": 0.5,
+      "hit_at_5": 1
+    },
+    "University Identity": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Student Services": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    },
+    "Faculty Profiles": {
+      "total": 2,
+      "mrr_sum": 2.0,
+      "hit_at_5": 2
+    },
+    "Postgraduate Programs": {
+      "total": 1,
+      "mrr_sum": 1.0,
+      "hit_at_5": 1
+    }
+  },
+  "queries": [
+    {
+      "id": "q01",
+      "category": "Administration",
+      "question": "Who is the Vice Chancellor of MSSU and what is their vision?",
+      "expected_files": [
+        "vice-chancellor.md",
+        "vice-chancellors-message.md",
+        "vice-chancellor-state-academy-starts-skilling-youths-for-overseas-careers.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 7503.37,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Vice Chancellors Message",
+        "RT-MSSU: Chancellor",
+        "RT-MSSU: Rtmssu Mssu I Spark Foundation Cohort 1"
+      ]
+    },
+    {
+      "id": "q02",
+      "category": "Programs & Fees",
+      "question": "What are the fees, duration, and seat capacity for B.Des in Animation?",
+      "expected_files": [
+        "b-des-in-animation.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 5261.98,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: B Des In Animation",
+        "RT-MSSU: B Des In Animation",
+        "RT-MSSU: Tender Expression Of Interest"
+      ]
+    },
+    {
+      "id": "q03",
+      "category": "Programs & Fees",
+      "question": "Tell me about the B.Des in Game Art program structure and locations.",
+      "expected_files": [
+        "b-des-in-game-art.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 7814.43,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: B Des In Game Art",
+        "RT-MSSU: B Des In Game Design",
+        "RT-MSSU: B Des In Game Art"
+      ]
+    },
+    {
+      "id": "q04",
+      "category": "Programs & Fees",
+      "question": "What courses and exit credentials exist in B.Des Game Design?",
+      "expected_files": [
+        "b-des-in-game-design.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 8212.64,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: B Des In Game Design",
+        "RT-MSSU: B Des In Game Art",
+        "RT-MSSU: B Des In Game Design"
+      ]
+    },
+    {
+      "id": "q05",
+      "category": "Special Academies",
+      "question": "What are the fees, duration, and courses at Sant Gadge Baba Swachh Bharat Skill Academy?",
+      "expected_files": [
+        "sant-gadge-baba-swachh-bharat-skill-academy.md",
+        "courses-swatch-bharat-academy.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 6323.99,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Sant Gadge Baba Swachh Bharat Skill Academy",
+        "RT-MSSU: Sant Gadge Baba Swachh Bharat Skill Academy",
+        "RT-MSSU: Sant Gadge Baba Swachh Bharat Skill Academy"
+      ]
+    },
+    {
+      "id": "q06",
+      "category": "International Skilling",
+      "question": "How does the Certificate Course in Japanese Language work and what salary can graduates earn in Japan?",
+      "expected_files": [
+        "certificate-course-in-japanese-language.md",
+        "international-jobs-skilling.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 8813.86,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Certificate Course In Japanese Language",
+        "RT-MSSU: Certificate Course In Japanese Language",
+        "RT-MSSU: Certificate Course In Japanese Language"
+      ]
+    },
+    {
+      "id": "q07",
+      "category": "Language Certifications",
+      "question": "What foreign language certificate courses are offered at MSSU?",
+      "expected_files": [
+        "certificate-courses.md",
+        "certificate-course-in-japanese-language.md",
+        "certificate-course-in-german-language.md",
+        "certificate-course-in-hebrew-language.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 8513.25,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Certificate Courses",
+        "RT-MSSU: Short Term Skilling Certifications",
+        "RT-MSSU: Programs Offered At Nagpur Centre"
+      ]
+    },
+    {
+      "id": "q08",
+      "category": "Undergraduate Programs",
+      "question": "What undergraduate skill degree programs are available at Maharashtra State Skills University?",
+      "expected_files": [
+        "ug-programs.md",
+        "programs-offered-at-navi-mumbai-centre.md"
+      ],
+      "first_rank": 12,
+      "rr": 0.08333333333333333,
+      "latency_ms": 23113.74,
+      "failure_mode": "RANKED_SUBOPTIMAL (Rank > 5)",
+      "retrieved_top_3": [
+        "RT-MSSU: Certificate Course In Japanese Language",
+        "RT-MSSU: Bridge Program",
+        "RT-MSSU: Enquiry Form"
+      ]
+    },
+    {
+      "id": "q09",
+      "category": "Data & Analytics",
+      "question": "What is the course overview and structure of B.Sc in Analytics?",
+      "expected_files": [
+        "b-sc-bachelor-of-science-in-analytics.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 4016.1,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: B Sc Bachelor Of Science In Analytics",
+        "RT-MSSU: B Sc Bachelor Of Science In Analytics",
+        "RT-MSSU: B Des In Animation"
+      ]
+    },
+    {
+      "id": "q10",
+      "category": "Business & Management",
+      "question": "What specializations or modules are covered under the BBA program?",
+      "expected_files": [
+        "bba.md"
+      ],
+      "first_rank": 3,
+      "rr": 0.3333333333333333,
+      "latency_ms": 8140.97,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Mba",
+        "RT-MSSU: Ug Programs",
+        "RT-MSSU: Bba"
+      ]
+    },
+    {
+      "id": "q11",
+      "category": "Engineering & Technology",
+      "question": "Are there skill programs in Cloud Computing and DevOps at MSSU?",
+      "expected_files": [
+        "skill-program-in-cloud-computing-devops.md"
+      ],
+      "first_rank": 3,
+      "rr": 0.3333333333333333,
+      "latency_ms": 4083.92,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Mssu Pune Campus",
+        "RT-MSSU: School Of Science Engineering And Technology Skills",
+        "RT-MSSU: Skill Program In Cloud Computing Devops"
+      ]
+    },
+    {
+      "id": "q12",
+      "category": "Engineering & Technology",
+      "question": "What hands-on skills are taught in the Mechatronics Engineering skill program?",
+      "expected_files": [
+        "skill-program-in-mechatronics-engineering.md"
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "latency_ms": 7075.33,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: B Tech In Mechatronics Engineering",
+        "RT-MSSU: Skill Program In Mechatronics Engineering",
+        "RT-MSSU: B Tech In Mechatronics Engineering"
+      ]
+    },
+    {
+      "id": "q13",
+      "category": "International Skilling",
+      "question": "What is the Swami Vivekananda International Skills Development Academy initiative for overseas jobs?",
+      "expected_files": [
+        "international-jobs-skilling.md",
+        "vice-chancellor-state-academy-starts-skilling-youths-for-overseas-careers.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 7027.03,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Vice Chancellor State Academy Starts Skilling Youths For Overseas Careers",
+        "RT-MSSU: International Jobs Skilling",
+        "RT-MSSU: Certificate Course In German Language"
+      ]
+    },
+    {
+      "id": "q14",
+      "category": "Governance",
+      "question": "Who are the distinguished members of MSSU Academic Council?",
+      "expected_files": [
+        "maharashtra-state-skills-universitys-academic-council-members.md"
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "latency_ms": 7172.55,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Uncategorized Meeting With Delegates From St Louis University",
+        "RT-MSSU: Maharashtra State Skills Universitys Academic Council Members",
+        "RT-MSSU: Artificial Intelligence Ai A Guide To Conversational Customer Engagement"
+      ]
+    },
+    {
+      "id": "q15",
+      "category": "Industry Partnerships",
+      "question": "Which organizations and corporate partners has MSSU signed MoUs with?",
+      "expected_files": [
+        "mous-of-mssu.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 4803.75,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Mous Of Mssu",
+        "RT-MSSU: Mous Of Mssu",
+        "RT-MSSU: Placement Cell"
+      ]
+    },
+    {
+      "id": "q16",
+      "category": "Events & Milestones",
+      "question": "How was the MSSU Foundation Day celebrated and what milestones were announced?",
+      "expected_files": [
+        "rtmssu-mssu-foundation-day.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 7861.1,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Rtmssu Mssu Foundation Day",
+        "RT-MSSU: Rtmssu Mssu I Spark Foundation Cohort 1",
+        "RT-MSSU: Chancellor"
+      ]
+    },
+    {
+      "id": "q17",
+      "category": "Campus & Centers",
+      "question": "What courses and faculties are located at the Navi Mumbai Centre?",
+      "expected_files": [
+        "programs-offered-at-navi-mumbai-centre.md"
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "latency_ms": 6099.16,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Mssu",
+        "RT-MSSU: Programs Offered At Navi Mumbai Centre",
+        "RT-MSSU: Programs Offered At Navi Mumbai Centre"
+      ]
+    },
+    {
+      "id": "q18",
+      "category": "Recruitment & Careers",
+      "question": "What non-teaching positions and exam coordinator posts are listed on the university portal?",
+      "expected_files": [
+        "academic-calendars.md",
+        "hirings-mssu-mssu-hirings.md"
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "latency_ms": 9793.2,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Careers 2",
+        "RT-MSSU: Academic Calendars",
+        "RT-MSSU: Exam Timetables"
+      ]
+    },
+    {
+      "id": "q19",
+      "category": "Workshops & Training",
+      "question": "What is covered in the 3 days hands-on workshop on Future Tech Robotics?",
+      "expected_files": [
+        "rtmssu-3-days-hands-on-workshop-on-future-tech-robotics.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 12364.5,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Rtmssu 3 Days Hands On Workshop On Future Tech Robotics",
+        "RT-MSSU: Rtmssu Fdp Nagpur Centre 1",
+        "RT-MSSU: Rtmssu 3 Days Hands On Workshop On Future Tech Robotics"
+      ]
+    },
+    {
+      "id": "q20",
+      "category": "Postgraduate & Diploma",
+      "question": "Tell me about the Post Graduate Diploma in Forex and Risk Management (PGDFERM)",
+      "expected_files": [
+        "diploma-in-forex-and-risk-management-pgdferm.md"
+      ],
+      "first_rank": 2,
+      "rr": 0.5,
+      "latency_ms": 8781.38,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: School Of Commerce Management Skills",
+        "RT-MSSU: Diploma In Forex And Risk Management Pgdferm",
+        "RT-MSSU: Diploma In Forex And Risk Management Pgdferm"
+      ]
+    },
+    {
+      "id": "q21",
+      "category": "University Identity",
+      "question": "What is the official MSSU Song and who wrote it?",
+      "expected_files": [
+        "mssu-song.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 6310.69,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Mssu Song",
+        "RT-MSSU: Artificial Intelligence Ai A Guide To Conversational Customer Engagement",
+        "RT-MSSU: Homepage"
+      ]
+    },
+    {
+      "id": "q22",
+      "category": "Student Services",
+      "question": "What feedback questions and service points are included in the MSSU Citizen Survey?",
+      "expected_files": [
+        "citizen-survey.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 2862.81,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Citizen Survey",
+        "RT-MSSU: Artificial Intelligence Ai A Guide To Conversational Customer Engagement",
+        "RT-MSSU: Citizen Survey"
+      ]
+    },
+    {
+      "id": "q23",
+      "category": "Faculty Profiles",
+      "question": "What is the background and academic profile of Dr. Amar Saxena?",
+      "expected_files": [
+        "faculty-profile-dr-amar-saxena.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 4746.75,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Faculty Profile Dr Amar Saxena",
+        "RT-MSSU: Faculty Profile Dr Arjun Vasatkar",
+        "RT-MSSU: Faculty Profile Dr Vasumathi Badrinathan"
+      ]
+    },
+    {
+      "id": "q24",
+      "category": "Faculty Profiles",
+      "question": "What is the specialization of faculty member Aniruddha Chavan?",
+      "expected_files": [
+        "faculty-profile-aniruddha-chavan.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 6262.52,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Faculty Profile Aniruddha Chavan",
+        "RT-MSSU: Faculty Profile Bhupinderjit Kaur",
+        "RT-MSSU: Faculty Profile Dr Rina Dongre"
+      ]
+    },
+    {
+      "id": "q25",
+      "category": "Postgraduate Programs",
+      "question": "What Master degree and post graduate programs are offered by Maharashtra State Skills University?",
+      "expected_files": [
+        "pg-programs.md"
+      ],
+      "first_rank": 1,
+      "rr": 1.0,
+      "latency_ms": 4090.98,
+      "failure_mode": "NONE",
+      "retrieved_top_3": [
+        "RT-MSSU: Pg Programs",
+        "RT-MSSU: Mssu Pune Campus",
+        "RT-MSSU: Programs Offered At Pune Centre"
+      ]
+    }
+  ]
+}

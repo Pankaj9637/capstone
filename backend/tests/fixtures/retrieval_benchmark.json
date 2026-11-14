@@ -1,0 +1,237 @@
+[
+  {
+    "id": "q01",
+    "category": "Administration",
+    "question": "Who is the Vice Chancellor of MSSU and what is their vision?",
+    "expected_files": [
+      "vice-chancellor.md",
+      "vice-chancellors-message.md",
+      "vice-chancellor-state-academy-starts-skilling-youths-for-overseas-careers.md"
+    ],
+    "expected_keywords": ["Apoorva Palkar", "Vice Chancellor", "vision"]
+  },
+  {
+    "id": "q02",
+    "category": "Programs & Fees",
+    "question": "What are the fees, duration, and seat capacity for B.Des in Animation?",
+    "expected_files": [
+      "b-des-in-animation.md"
+    ],
+    "expected_keywords": ["2,87,485", "Animation", "30", "B.Des"]
+  },
+  {
+    "id": "q03",
+    "category": "Programs & Fees",
+    "question": "Tell me about the B.Des in Game Art program structure and locations.",
+    "expected_files": [
+      "b-des-in-game-art.md"
+    ],
+    "expected_keywords": ["Game Art", "Navi Mumbai", "Pune", "Nagpur"]
+  },
+  {
+    "id": "q04",
+    "category": "Programs & Fees",
+    "question": "What courses and exit credentials exist in B.Des Game Design?",
+    "expected_files": [
+      "b-des-in-game-design.md"
+    ],
+    "expected_keywords": ["Game Design", "B. Voc", "B. Design", "Integrated M. Design"]
+  },
+  {
+    "id": "q05",
+    "category": "Special Academies",
+    "question": "What are the fees, duration, and courses at Sant Gadge Baba Swachh Bharat Skill Academy?",
+    "expected_files": [
+      "sant-gadge-baba-swachh-bharat-skill-academy.md",
+      "courses-swatch-bharat-academy.md"
+    ],
+    "expected_keywords": ["Sant Gadge Baba", "Housekeeping", "BVG", "Facility Supervisor"]
+  },
+  {
+    "id": "q06",
+    "category": "International Skilling",
+    "question": "How does the Certificate Course in Japanese Language work and what salary can graduates earn in Japan?",
+    "expected_files": [
+      "certificate-course-in-japanese-language.md",
+      "international-jobs-skilling.md"
+    ],
+    "expected_keywords": ["Japanese", "SSW", "NSDC", "180,000", "220,000"]
+  },
+  {
+    "id": "q07",
+    "category": "Language Certifications",
+    "question": "What foreign language certificate courses are offered at MSSU?",
+    "expected_files": [
+      "certificate-courses.md",
+      "certificate-course-in-japanese-language.md",
+      "certificate-course-in-german-language.md",
+      "certificate-course-in-hebrew-language.md"
+    ],
+    "expected_keywords": ["German", "Japanese", "Language"]
+  },
+  {
+    "id": "q08",
+    "category": "Undergraduate Programs",
+    "question": "What undergraduate skill degree programs are available at Maharashtra State Skills University?",
+    "expected_files": [
+      "ug-programs.md",
+      "programs-offered-at-navi-mumbai-centre.md"
+    ],
+    "expected_keywords": ["Undergraduate", "B.Des", "BBA", "B.Sc"]
+  },
+  {
+    "id": "q09",
+    "category": "Data & Analytics",
+    "question": "What is the course overview and structure of B.Sc in Analytics?",
+    "expected_files": [
+      "b-sc-bachelor-of-science-in-analytics.md"
+    ],
+    "expected_keywords": ["Analytics", "B.Sc", "Data"]
+  },
+  {
+    "id": "q10",
+    "category": "Business & Management",
+    "question": "What specializations or modules are covered under the BBA program?",
+    "expected_files": [
+      "bba.md"
+    ],
+    "expected_keywords": ["BBA", "Management", "Business"]
+  },
+  {
+    "id": "q11",
+    "category": "Engineering & Technology",
+    "question": "Are there skill programs in Cloud Computing and DevOps at MSSU?",
+    "expected_files": [
+      "skill-program-in-cloud-computing-devops.md"
+    ],
+    "expected_keywords": ["Cloud Computing", "DevOps"]
+  },
+  {
+    "id": "q12",
+    "category": "Engineering & Technology",
+    "question": "What hands-on skills are taught in the Mechatronics Engineering skill program?",
+    "expected_files": [
+      "skill-program-in-mechatronics-engineering.md"
+    ],
+    "expected_keywords": ["Mechatronics", "Robotics", "Automation"]
+  },
+  {
+    "id": "q13",
+    "category": "International Skilling",
+    "question": "What is the Swami Vivekananda International Skills Development Academy initiative for overseas jobs?",
+    "expected_files": [
+      "international-jobs-skilling.md",
+      "vice-chancellor-state-academy-starts-skilling-youths-for-overseas-careers.md"
+    ],
+    "expected_keywords": ["Swami Vivekananda", "NSDC", "overseas", "international"]
+  },
+  {
+    "id": "q14",
+    "category": "Governance",
+    "question": "Who are the distinguished members of MSSU Academic Council?",
+    "expected_files": [
+      "maharashtra-state-skills-universitys-academic-council-members.md"
+    ],
+    "expected_keywords": ["Academic Council", "Members"]
+  },
+  {
+    "id": "q15",
+    "category": "Industry Partnerships",
+    "question": "Which organizations and corporate partners has MSSU signed MoUs with?",
+    "expected_files": [
+      "mous-of-mssu.md"
+    ],
+    "expected_keywords": ["MoU", "Partners", "Industry"]
+  },
+  {
+    "id": "q16",
+    "category": "Events & Milestones",
+    "question": "How was the MSSU Foundation Day celebrated and what milestones were announced?",
+    "expected_files": [
+      "rtmssu-mssu-foundation-day.md"
+    ],
+    "expected_keywords": ["Foundation Day", "celebration", "milestones"]
+  },
+  {
+    "id": "q17",
+    "category": "Campus & Centers",
+    "question": "What courses and faculties are located at the Navi Mumbai Centre?",
+    "expected_files": [
+      "programs-offered-at-navi-mumbai-centre.md"
+    ],
+    "expected_keywords": ["Navi Mumbai", "Centre", "programs"]
+  },
+  {
+    "id": "q18",
+    "category": "Recruitment & Careers",
+    "question": "What non-teaching positions and exam coordinator posts are listed on the university portal?",
+    "expected_files": [
+      "academic-calendars.md",
+      "hirings-mssu-mssu-hirings.md"
+    ],
+    "expected_keywords": ["Non-Teaching", "Senior Consultant", "Assistant"]
+  },
+  {
+    "id": "q19",
+    "category": "Workshops & Training",
+    "question": "What is covered in the 3 days hands-on workshop on Future Tech Robotics?",
+    "expected_files": [
+      "rtmssu-3-days-hands-on-workshop-on-future-tech-robotics.md"
+    ],
+    "expected_keywords": ["Workshop", "Robotics", "Future Tech"]
+  },
+  {
+    "id": "q20",
+    "category": "Postgraduate & Diploma",
+    "question": "Tell me about the Post Graduate Diploma in Forex and Risk Management (PGDFERM)",
+    "expected_files": [
+      "diploma-in-forex-and-risk-management-pgdferm.md"
+    ],
+    "expected_keywords": ["PGDFERM", "Forex", "Risk Management"]
+  },
+  {
+    "id": "q21",
+    "category": "University Identity",
+    "question": "What is the official MSSU Song and who wrote it?",
+    "expected_files": [
+      "mssu-song.md"
+    ],
+    "expected_keywords": ["Song", "Anthem", "MSSU"]
+  },
+  {
+    "id": "q22",
+    "category": "Student Services",
+    "question": "What feedback questions and service points are included in the MSSU Citizen Survey?",
+    "expected_files": [
+      "citizen-survey.md"
+    ],
+    "expected_keywords": ["Citizen", "Survey", "feedback"]
+  },
+  {
+    "id": "q23",
+    "category": "Faculty Profiles",
+    "question": "What is the background and academic profile of Dr. Amar Saxena?",
+    "expected_files": [
+      "faculty-profile-dr-amar-saxena.md"
+    ],
+    "expected_keywords": ["Amar Saxena", "Faculty", "Professor"]
+  },
+  {
+    "id": "q24",
+    "category": "Faculty Profiles",
+    "question": "What is the specialization of faculty member Aniruddha Chavan?",
+    "expected_files": [
+      "faculty-profile-aniruddha-chavan.md"
+    ],
+    "expected_keywords": ["Aniruddha Chavan", "Faculty"]
+  },
+  {
+    "id": "q25",
+    "category": "Postgraduate Programs",
+    "question": "What Master degree and post graduate programs are offered by Maharashtra State Skills University?",
+    "expected_files": [
+      "pg-programs.md"
+    ],
+    "expected_keywords": ["PG", "Postgraduate", "Master"]
+  }
+]

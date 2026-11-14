@@ -1,0 +1,114 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: college-rag-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: collegerag
+      POSTGRES_PASSWORD: ChangeThisStrongPostgresPassword2026
+      POSTGRES_DB: college_rag
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - internal-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U collegerag -d college_rag"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  llm-runtime:
+    image: ollama/ollama:latest
+    container_name: college-rag-llm
+    restart: unless-stopped
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      - internal-net
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 3
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: college-rag-api
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://collegerag:ChangeThisStrongPostgresPassword2026@postgres:5432/college_rag
+      - LOCAL_LLM_URL=http://llm-runtime:11434
+    volumes:
+      - document_storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      llm-runtime:
+        condition: service_healthy
+    networks:
+      - internal-net
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/health/live || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: college-rag-worker
+    restart: unless-stopped
+    command: ["python", "app/worker.py"]
+    env_file: .env
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://collegerag:ChangeThisStrongPostgresPassword2026@postgres:5432/college_rag
+      - LOCAL_LLM_URL=http://llm-runtime:11434
+    volumes:
+      - document_storage:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - internal-net
+
+  admin-ui:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: college-rag-admin-ui
+    restart: unless-stopped
+    environment:
+      - NEXT_PUBLIC_API_URL=https://chat.college.edu/api/v1
+    depends_on:
+      - api
+    networks:
+      - internal-net
+
+  gateway:
+    image: nginx:alpine
+    container_name: college-rag-gateway
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./widget:/usr/share/nginx/html/widget:ro
+    depends_on:
+      - api
+      - admin-ui
+    networks:
+      - internal-net
+
+networks:
+  internal-net:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  ollama_models:
+  document_storage:
